@@ -1,0 +1,36 @@
+TY  - JOUR
+AU  - Afzal, Hadeeqa
+AU  - Amjad, Madiha
+AU  - Raza, Ali
+AU  - Munir, Kashif
+AU  - Villar, Santos Gracia
+AU  - Lopez, Luis Alonso Dzul
+AU  - Ashraf, Imran
+PY  - 2025
+TI  - Incorporating soil information with machine learning for crop recommendation to improve agricultural output
+JO  - Scientific Reports
+VL  - 15
+SP  - 8560
+DO  - 10.1038/s41598-025-88676-z
+ER  -
+TY  - JOUR
+AU  - Breiman, Leo
+PY  - 2001
+TI  - Random forests
+JO  - Machine Learning
+VL  - 45
+SP  - 5
+EP  - 32
+DO  - 10.1023/A:1010933404324
+ER  -
+TY  - JOUR
+AU  - Rajendran, T.
+PY  - 2025
+TI  - Data-driven crop recommendation from soil and climate parameters: a comparative machine-learning study
+JO  - International Journal of Agriculture and Animal Production
+VL  - 5
+IS  - 2
+SP  - 71
+EP  - 80
+DO  - 10.55529/ijaap.52.71.80
+ER  -
